@@ -24,7 +24,7 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 
 **TODO:** Details
 
-1. See *Documentation/Readme.txt* to generate the API docs
+1. See [Documentation/Readme.txt](https://github.com/ezEngine/ezEngine/blob/dev/Documentation/Readme.txt) to generate the API docs
 1. Check out <https://github.com/ezEngine/api-docs>
 1. Replace the existing commits, only keep the first one plus your update (push -f)
 
