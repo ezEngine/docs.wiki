@@ -20,6 +20,14 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
     * label = release
     * merge, DON'T squash
 
+## Update the API docs
+
+**TODO:** Details
+
+1. See *Documentation/Readme.txt* to generate the API docs
+1. Check out <https://github.com/ezEngine/api-docs>
+1. Replace the existing commits, only keep the first one plus your update (push -f)
+
 ## Update Closed Issues
 
 1. Look at closed issues without a milestone: <https://github.com/ezEngine/ezEngine/issues?q=is%3Aissue+is%3Aclosed+no%3Amilestone>
