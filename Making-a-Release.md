@@ -1,5 +1,3 @@
-# Making a Release
-
 Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 
 ## Update the Release Notes
