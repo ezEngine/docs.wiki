@@ -1,14 +1,9 @@
 Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 
-## Update the Release Notes
-
-1. Check out the docs repository: <https://github.com/ezEngine/docs>
-1. Go through the list of commits on 'dev', see what changed since the last release
-1. Update <http://ezengine.net/releases/WhatsNew.htm>
-
 ## Preparing the branch
 
 1. Make sure 'dev' builds on all platforms and all tests run
+1. Go to CheckVersion.cpp, ezQtVersionChecker::GetOwnVersion() and update the code with the upcomding release version. Commit this change to 'dev'.
 1. Start and test all samples
 1. Start and test Editor, Inspector, FileServe, etc
 1. Commit fixes where necessary
@@ -17,6 +12,16 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
     * milestone = 'Next Release'
     * label = release
     * merge, DON'T squash
+
+## Update the Release Notes
+
+1. Check out the docs repository: <https://github.com/ezEngine/docs>
+1. Go to <http://ezengine.net/releases/release-notes.html>
+1. Create a sub-page for the new release and reference it in the release notes page.
+1. Go through the list of commits on 'dev', see what changed since the last release.
+1. **DO NOT UPDATE THE LATEST VERSION YET**
+    * This is read by existing installations to determine a new version. The moment you update this, users may be informed that a new version is released, so wait with this change till the very end!
+1. You can already commit these changes, they will become visible online but that's not a problem.
 
 ## Update the API docs
 
@@ -83,6 +88,11 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. Mention the closed milestone
 1. If any major features have been added, you can mention them directly in the GitHub release description
 1. Publish the release
+
+## Update the 'Latest Version' in the Release Notes
+
+1. On the Release Notes page (http://ezengine.net/releases/release-notes.html) update the latest version to what was just released.
+1. Once this goes online, existing installations will start showing a notification, that a new release is available.
 
 ## Let your friends know about it
 
