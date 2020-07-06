@@ -7,7 +7,7 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. Start and test all samples
 1. Start and test Editor, Inspector, FileServe, etc
 1. Commit fixes where necessary
-1. Create a PR to 'master'
+1. Create a PR to 'release'
     * name = 'Release YY.M'
     * milestone = 'Next Release'
     * label = release
@@ -48,7 +48,7 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. Download and extract the previous release
     * for folder size comparison
     * for top-level .bat and Readme files
-1. Check out 'master'
+1. Check out 'release'
 1. Clean the repository
     1. git clean -dxf
     1. Also in sub-module 'Content'
@@ -82,7 +82,7 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. Look at previous release for inspiration
 1. name = "ezEngine Release MONTH YEAR"
 1. tag = release-YY.M
-1. target = master
+1. target = release
 1. Attach your zip package
 1. Mention the release notes: <http://ezengine.net/releases/WhatsNew.htm>
 1. Mention the closed milestone
