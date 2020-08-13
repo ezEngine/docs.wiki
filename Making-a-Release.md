@@ -50,7 +50,8 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. Check out 'release'
 1. Clean the repository
     1. git clean -dxf
-    1. Also in sub-module 'Content'
+    1. also clean sub-module 'Data\Content'
+    1. also clean sub-module 'Data\Tools\Precompiled'
 1. Switch to 'Release' build and compile everything
 1. Create a new folder 'ezEngine.Release.YY.M' somewhere
 1. Copy top-level '.bat' and 'Readme' files etc from previous release
