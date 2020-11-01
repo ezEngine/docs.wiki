@@ -39,11 +39,11 @@ The compiler backend can already be replaced with a different implementation. An
 
 ### Old OpenGL code
 
-In git commit 4162de4dd8eb2bdb0e654d5eb36b05b187cba3e1 we removed an OpenGL implementation of RendererFoundation. It had not been maintained in a long time and was outdated and probably didn't even compile anymore even at that point. However, IF anyone wants to look into doing an OpenGL (4) implementation, this would at least be a starting point.
+In git commit [4162de4dd8eb2bdb0e654d5eb36b05b187cba3e1](https://github.com/ezEngine/ezEngine/commit/4162de4dd8eb2bdb0e654d5eb36b05b187cba3e1) we removed an OpenGL implementation of RendererFoundation. It had not been maintained in a long time and was outdated and probably didn't even compile anymore even at that point. However, IF anyone wants to look into doing an OpenGL (4) implementation, this would at least be a starting point.
 
 ## Window + Input
 
-There is a very old SFML binding to create a window and get input from the OS. See the _Core > System > Implementation_. This had been done on Windows many years ago. A good start would be to
+There is a very old [SFML](https://www.sfml-dev.org) binding to create a window and get input from the OS. See the _Core > System > Implementation_. This had been done on Windows many years ago. A good start would be to
 
 1. Start on Windows (switch the used impl from native to SFML) and get the SFML implementation running again. It is unclear whether the current implementation still compiles.
 1. Upgrade to the latest SFML version.
