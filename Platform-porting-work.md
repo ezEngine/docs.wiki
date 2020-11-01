@@ -8,7 +8,7 @@ It would be helpful if someone tracks down missing pieces. E.g. exactly which co
 
 Low level OS specific functionality is found in _Foundation_ and _Core_.
 
-Platforms specific code paths are always guarded with
+Platform specific code paths are always guarded with
 
 ```cpp
 #if EZ_ENABLED(EZ_PLATFORM_XYZ)
