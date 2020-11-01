@@ -47,8 +47,9 @@ There is a very old [SFML](https://www.sfml-dev.org) binding to create a window 
 
 1. Start on Windows (switch the used impl from native to SFML) and get the SFML implementation running again. It is unclear whether the current implementation still compiles.
 1. Upgrade to the latest SFML version.
-1. Build a very simple app with it that doesn't use the renderer at all (create window, log input).
-1. Switch to a different platform and make it work there as well.
+1. With these changes, sample projects such as [Asteroids](http://ezengine.net/samples/asteroids.html), or the [Texture Sample](http://ezengine.net/samples/texture-sample.html) should work fine.
+1. Build a very simple app with it that doesn't use the renderer at all (only create a window and log some input).
+1. Switch to a different platform and make it work there, as well.
 
 ## Editor
 
