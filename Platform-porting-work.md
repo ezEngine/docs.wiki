@@ -35,7 +35,7 @@ There is currently only a DX11 implementation of the renderer. Long term, having
 
 The most problematic area are shaders. They are written in HLSL and directly compiled to DXIL for D3D11. For other platforms we would need to use a tool that compiles from HLSL to SPIR-V and potentially further to the platform specific representation.
 
-The compiler backend can already be replaced with a different implementation. An interesting project would be to write a compiler that goes from HLSL -> SPIR-V -> HLSL and see whether that works, at all. An important aspect is shader reflection. We need reflection information to know where to bind textures, uniform buffers, etc to. We currently get that information from the HLSL compiler, but for cross platform to work, it would be better to get this from a platform agnostic source. It would it also a question whether the reflection information is equally valid across all platforms. E.g. would texture A always need to be bound to slot 0, or could the slot index depend on the target platform?
+The compiler backend can already be replaced with a different implementation. An interesting project would be to write a compiler that goes from HLSL -> SPIR-V -> HLSL and see whether that works, at all. An important aspect is shader reflection. We need reflection information to know where to bind textures, uniform buffers, etc to. We currently get that information from the HLSL compiler, but for cross platform to work, it would be better to get this from a platform agnostic source. It would also be a question whether the reflection information is equally valid across all platforms. E.g. would texture A always need to be bound to slot 0, or could the slot index depend on the target platform?
 
 ### Old OpenGL code
 
