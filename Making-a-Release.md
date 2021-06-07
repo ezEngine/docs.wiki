@@ -1,5 +1,22 @@
 Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 
+## Update Closed Issues
+
+1. Look at closed issues without a milestone: <https://github.com/ezEngine/ezEngine/issues?q=is%3Aissue+is%3Aclosed+no%3Amilestone>
+1. Assign the 'Next Release' milestone to all the "good" issues, ie. the ones that were solved, not closed as no repo, not a bug, etc.
+1. Assign the 'Next Release - No Milestone' milestone to the ones that shouldn't be advertised.
+1. Do the same for the closed pull requests: <https://github.com/ezEngine/ezEngine/pulls?q=is%3Apr+is%3Aclosed+no%3Amilestone>
+
+## Update the Release Notes
+
+1. Check out the docs repository: <https://github.com/ezEngine/docs-src>
+1. Go to <https://ezengine.net/pages/releases/releases.html>
+1. Create a sub-page for the new release and reference it in the release notes page.
+1. Use the next milestone as reference: <https://github.com/ezEngine/ezEngine/milestones>, as well as the commits on 'dev'.
+1. **DO NOT UPDATE THE LATEST VERSION YET**
+    * This is read by existing installations to determine a new version. The moment you update this, users may be informed that a new version is released, so wait with this change till the very end!
+1. You can already commit these changes, they will become visible online but that's not a problem.
+
 ## Preparing the branch
 
 1. Update the precompiled tools.
@@ -14,28 +31,11 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
     * label = release
     * merge, DON'T squash
 
-## Update the Release Notes
-
-1. Check out the docs repository: <https://github.com/ezEngine/docs>
-1. Go to <http://ezengine.net/releases/release-notes.html>
-1. Create a sub-page for the new release and reference it in the release notes page.
-1. Go through the list of commits on 'dev', see what changed since the last release.
-1. **DO NOT UPDATE THE LATEST VERSION YET**
-    * This is read by existing installations to determine a new version. The moment you update this, users may be informed that a new version is released, so wait with this change till the very end!
-1. You can already commit these changes, they will become visible online but that's not a problem.
-
 ## Update the API docs
 
 1. See [Documentation/Readme.md](https://github.com/ezEngine/ezEngine/blob/dev/Documentation/Readme.md) to generate the API docs
 1. Check out <https://github.com/ezEngine/api-docs>
 1. Replace the existing commits, only keep the first one plus your update (git push -f)
-
-## Update Closed Issues
-
-1. Look at closed issues without a milestone: <https://github.com/ezEngine/ezEngine/issues?q=is%3Aissue+is%3Aclosed+no%3Amilestone>
-1. Assign the 'Next Release' milestone to all the "good" issues, ie. the ones that were solved, not closed as no repo, not a bug, etc.
-1. Assign the 'Next Release - No Milestone' milestone to the ones that shouldn't be advertised.
-1. Do the same for the closed pull requests: <https://github.com/ezEngine/ezEngine/pulls?q=is%3Apr+is%3Aclosed+no%3Amilestone>
 
 ## Update Milestones
 
