@@ -76,7 +76,6 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. Now all asset caches and shader caches should be up to date
 1. Compare folder size to previous release
     * If significantly different, check what was added and whether it can be removed
-1. 'zip' the folder (not '7z')
 
 ## Draft a GitHub release
 
@@ -86,14 +85,14 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. tag = release-YY.M
 1. target = release
 1. Attach your zip package
-1. Mention the release notes: <http://ezengine.net/releases/release-notes.html>
+1. Mention the release notes: <https://ezengine.net/pages/releases/releases.html>
 1. Mention the closed [milestone](https://github.com/ezEngine/ezEngine/milestones)
 1. If any major features have been added, you can mention them directly in the GitHub release description
 1. Publish the release
 
 ## Update the 'Latest Version' in the Release Notes
 
-1. On the Release Notes page (http://ezengine.net/releases/release-notes.html) update the latest version to what was just released.
+1. On the Release Notes page (https://ezengine.net/pages/releases/releases.html) update the latest version to what was just released.
 1. Once this goes online, existing installations will start showing a notification, that a new release is available.
 
 ## Let your friends know about it
