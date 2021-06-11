@@ -20,8 +20,8 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 ## Preparing the branch
 
 1. Update the precompiled tools:
-  1. Run the [Update Precompiled Tools Action](https://github.com/ezEngine/ezEngine/actions/workflows/update-precompiled-tools.yml)
-  1. Update the submodule reference on the ezEngine 'dev' branch
+    1. Run the [Update Precompiled Tools Action](https://github.com/ezEngine/ezEngine/actions/workflows/update-precompiled-tools.yml)
+    1. Update the submodule reference on the ezEngine 'dev' branch
 1. Make sure 'dev' builds on all platforms and all tests run
 1. Go to CheckVersion.cpp, ezQtVersionChecker::GetOwnVersion() and update the code with the upcoming release version. Commit this change to 'dev'.
 1. Start and test all samples
