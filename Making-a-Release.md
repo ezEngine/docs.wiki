@@ -35,6 +35,7 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 
 ## Update the API docs
 
+1. Make sure the Doxyfile has the right 'PROJECT_NUMBER' set (this could be automated in the pipeline, looking up version.txt)
 1. Run the [Update API Docs Action](https://github.com/ezEngine/ezEngine/actions/workflows/update-api-docs.yml)
 1. Have a look at <https://github.com/ezEngine/api-docs>. If necessary rebase and force push to remove old commits to reduce the repository size.
 
