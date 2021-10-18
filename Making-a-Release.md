@@ -7,6 +7,12 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. Assign the 'Next Release - No Milestone' milestone to the ones that shouldn't be advertised.
 1. Do the same for the closed pull requests: <https://github.com/ezEngine/ezEngine/pulls?q=is%3Apr+is%3Aclosed+no%3Amilestone>
 
+## Update the Version number
+
+1. Open 'version.txt' in the repo root and update it with the upcoming release version.
+1. Make sure the Doxyfile has the right 'PROJECT_NUMBER' set (this could be automated in the pipeline, looking up version.txt)
+1. Commit these changes to 'dev'.
+
 ## Prepare the Release Notes
 
 1. Look at the [previous milestone](https://github.com/ezEngine/ezEngine/releases) for inspiration.
@@ -18,7 +24,6 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
     1. Run the [Update Precompiled Tools Action](https://github.com/ezEngine/ezEngine/actions/workflows/update-precompiled-tools.yml)
     1. Update the submodule reference on the ezEngine 'dev' branch
 1. Make sure 'dev' builds on all platforms and all tests run
-1. Open 'version.txt' in the repo root and update it with the upcoming release version. Commit this change to 'dev'.
 1. Start and test all samples
 1. Start and test Editor, Inspector, FileServe, etc
 1. Commit fixes where necessary
