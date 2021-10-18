@@ -13,10 +13,11 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. Make sure the Doxyfile has the right 'PROJECT_NUMBER' set (this could be automated in the pipeline, looking up version.txt)
 1. Commit these changes to 'dev'.
 
-## Prepare the Release Notes
+## Update the API docs
 
-1. Look at the [previous milestone](https://github.com/ezEngine/ezEngine/releases) for inspiration.
-1. Use the list of PRs and issues for the [next milestone](https://github.com/ezEngine/ezEngine/milestones) as reference.
+1. Make sure the Doxyfile has the right 'PROJECT_NUMBER' set (this could be automated in the pipeline, looking up version.txt)
+1. Run the [Update API Docs Action](https://github.com/ezEngine/ezEngine/actions/workflows/update-api-docs.yml)
+1. Have a look at <https://github.com/ezEngine/api-docs>. If necessary rebase and force push to remove old commits to reduce the repository size.
 
 ## Preparing the branch
 
@@ -33,11 +34,10 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
     * label = release
     * merge, DON'T squash
 
-## Update the API docs
+## Prepare the Release Notes
 
-1. Make sure the Doxyfile has the right 'PROJECT_NUMBER' set (this could be automated in the pipeline, looking up version.txt)
-1. Run the [Update API Docs Action](https://github.com/ezEngine/ezEngine/actions/workflows/update-api-docs.yml)
-1. Have a look at <https://github.com/ezEngine/api-docs>. If necessary rebase and force push to remove old commits to reduce the repository size.
+1. Look at the [previous milestone](https://github.com/ezEngine/ezEngine/releases) for inspiration.
+1. Use the list of PRs and issues for the [next milestone](https://github.com/ezEngine/ezEngine/milestones) as reference.
 
 ## Update Milestones
 
@@ -92,7 +92,7 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. If any major features have been added, you can mention them directly in the GitHub release description
 1. Publish the release
 
-## Update the 'Latest Version' in the Release Notes
+## Update the 'Latest Version' online
 
 1. On the Release Notes page (https://ezengine.net/pages/getting-started/binaries.html) update the latest version to what was just released.
 1. Once this goes online, existing installations will start showing a notification, that a new release is available.
