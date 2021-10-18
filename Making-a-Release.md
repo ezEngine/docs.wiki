@@ -7,15 +7,10 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. Assign the 'Next Release - No Milestone' milestone to the ones that shouldn't be advertised.
 1. Do the same for the closed pull requests: <https://github.com/ezEngine/ezEngine/pulls?q=is%3Apr+is%3Aclosed+no%3Amilestone>
 
-## Update the Release Notes
+## Prepare the Release Notes
 
-1. Check out the docs repository: <https://github.com/ezEngine/docs-src>
-1. Go to <https://ezengine.net/pages/releases/releases.html>
-1. Create a sub-page for the new release and reference it in the release notes page.
-1. Use the next milestone as reference: <https://github.com/ezEngine/ezEngine/milestones>, as well as the commits on 'dev'.
-1. **DO NOT UPDATE THE LATEST VERSION YET**
-    * This is read by existing installations to determine a new version. The moment you update this, users may be informed that a new version is released, so wait with this change till the very end!
-1. You can already commit these changes, they will become visible online but that's not a problem.
+1. Look at the [previous milestone](https://github.com/ezEngine/ezEngine/releases) for inspiration.
+1. Use the list of PRs and issues for the [next milestone](https://github.com/ezEngine/ezEngine/milestones) as reference.
 
 ## Preparing the branch
 
@@ -94,7 +89,7 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 
 ## Update the 'Latest Version' in the Release Notes
 
-1. On the Release Notes page (https://ezengine.net/pages/releases/releases.html) update the latest version to what was just released.
+1. On the Release Notes page (https://ezengine.net/pages/getting-started/binaries.html) update the latest version to what was just released.
 1. Once this goes online, existing installations will start showing a notification, that a new release is available.
 
 ## Let your friends know about it
