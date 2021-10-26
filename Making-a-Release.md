@@ -19,20 +19,28 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. Run the [Update API Docs Action](https://github.com/ezEngine/ezEngine/actions/workflows/update-api-docs.yml)
 1. Have a look at <https://github.com/ezEngine/api-docs>. If necessary rebase and force push to remove old commits to reduce the repository size.
 
-## Preparing the branch
+## Update the precompiled tools:
 
-1. Update the precompiled tools:
-    1. Run the [Update Precompiled Tools Action](https://github.com/ezEngine/ezEngine/actions/workflows/update-precompiled-tools.yml)
-    1. Update the submodule reference on the ezEngine 'dev' branch
-1. Make sure 'dev' builds on all platforms and all tests run
-1. Start and test all samples
-1. Start and test Editor, Inspector, FileServe, etc
-1. Commit fixes where necessary
+1. Run the [Update Precompiled Tools Action](https://github.com/ezEngine/ezEngine/actions/workflows/update-precompiled-tools.yml)
+1. Update the submodule reference on the ezEngine 'dev' branch
+
+## Prepare the binary package
+
+1. Run the [Build Release Package Action](https://github.com/ezEngine/ezEngine/actions/workflows/build-release-package.yml)
+1. Download package and test
+  1. Start and test all samples
+  1. Start and test Editor, Inspector, FileServe, etc
+  1. If you find any issues, commit fixes and start over
+1. Now all asset caches and shader caches should be up to date
+1. (7) zip it again
+
+## Merge to the Release branch
+
 1. Create a PR to 'release'
-    * name = 'Release YY.M'
-    * milestone = 'Next Release'
-    * label = release
-    * merge, DON'T squash
+  * name = 'Release YY.M'
+  * milestone = 'Next Release'
+  * label = release
+1. merge, DON'T squash
 
 ## Prepare the Release Notes
 
@@ -45,39 +53,6 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. Rename the 'Next Release' milestone to 'Release YY.M'
 1. 'Close' the milestone
 1. Add a new milestone named 'Next Release'
-
-## Prepare the binary package
-
-1. Download and extract the previous release
-    * for folder size comparison
-    * for top-level .bat and Readme files
-1. Check out 'release'
-1. Clean the repository
-    1. git clean -dxf
-    1. also clean sub-module 'Data\Content'
-    1. also clean sub-module 'Data\Tools\Precompiled'
-1. Switch to 'Release' build and compile everything
-1. Create a new folder 'ezEngine.Release.YY.M' somewhere
-1. Copy top-level '.bat' and 'Readme' files etc from previous release
-    1. Review and update those files
-1. Copy 'Data' and 'Output' folders from repository
-    1. Delete 'Output/Lib'
-    1. Delete all *.pdb
-    1. Delete 'Data/UnitTests'
-    1. Delete 'Data/Tools/Precompiled'
-1. Open, transform and test editor projects
-    * Testing Chambers
-    * RTS
-    * Asteroids
-1. Start all Samples
-    * Asteroids
-    * ComputeShaderHistogram
-    * TextureSample
-1. Start all Tools
-    * Inspector
-1. Now all asset caches and shader caches should be up to date
-1. Compare folder size to previous release
-    * If significantly different, check what was added and whether it can be removed
 
 ## Draft a GitHub release
 
