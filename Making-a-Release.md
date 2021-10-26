@@ -68,7 +68,7 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 
 ## Update the 'Latest Version' online
 
-1. On the Release Notes page (https://ezengine.net/pages/getting-started/binaries.html) update the latest version to what was just released.
+1. On [this page](https://ezengine.net/pages/getting-started/binaries.html) update the latest version to what was just released.
 1. Once this goes online, existing installations will start showing a notification, that a new release is available.
 
 ## Let your friends know about it
