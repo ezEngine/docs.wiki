@@ -62,9 +62,8 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. tag = release-YY.M
 1. target = release
 1. Attach your zip package
-1. Mention the release notes: <https://ezengine.net/pages/releases/releases.html>
+1. Write the release notes
 1. Mention the closed [milestone](https://github.com/ezEngine/ezEngine/milestones)
-1. If any major features have been added, you can mention them directly in the GitHub release description
 1. Publish the release
 
 ## Update the 'Latest Version' online
