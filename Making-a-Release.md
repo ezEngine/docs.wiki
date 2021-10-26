@@ -28,18 +28,18 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 
 1. Run the [Build Release Package Action](https://github.com/ezEngine/ezEngine/actions/workflows/build-release-package.yml)
 1. Download package and test
-  1. Start and test all samples
-  1. Start and test Editor, Inspector, FileServe, etc
-  1. If you find any issues, commit fixes and start over
+    1. Start and test all samples
+    1. Start and test Editor, Inspector, FileServe, etc
+    1. If you find any issues, commit fixes and start over
 1. Now all asset caches and shader caches should be up to date
 1. (7) zip it again
 
 ## Merge to the Release branch
 
 1. Create a PR to 'release'
-  * name = 'Release YY.M'
-  * milestone = 'Next Release'
-  * label = release
+    * name = 'Release YY.M'
+    * milestone = 'Next Release'
+    * label = release
 1. merge, DON'T squash
 
 ## Prepare the Release Notes
