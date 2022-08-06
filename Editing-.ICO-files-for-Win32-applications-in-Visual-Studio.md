@@ -1,5 +1,3 @@
-# Editing .ICO files for Win32 applications in Visual Studio
-
 Visual Studio wants an .ico file for the application icon.
 
 The ICO editor in Visual Studio is unable to **edit** (paint) images that use 32 bit, though! All editing functionality (including pasting) is just disabled, making this pretty much impossible.
