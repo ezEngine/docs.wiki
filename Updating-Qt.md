@@ -6,7 +6,7 @@
 * Create a folder for the final output: `C:\code\qt\install`
 * Start a `x64 Native Tools Command Prompt for VS 2022`. Make sure it has both ruby and perl in the `PATH`.
 * cd into `C:\code\qt\qt6-build`
-* Run the qt configure command: `..\configure.bat -submodules qtsvg,qtbase -nomake examples -nomake tests -prefix C:\code\qt\install -release -force-debug-info`
+* Run the qt configure command: `..\configure.bat -submodules qtsvg,qtbase -nomake examples -nomake tests -prefix C:\code\qt\install -debug-and-release -force-debug-info`
 * Build: `ninja`
 * Produce the final package: `ninja install`
 * Now rename the `install` folder to your new Qt version. e.g. `Qt6-6.4.0-vs143-x64`. Zip the resulting folder using 7z so that the 7z file contains the  `Qt6-6.4.0-vs143-x64` folder.
