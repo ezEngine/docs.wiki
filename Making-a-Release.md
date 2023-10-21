@@ -3,8 +3,7 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 ## Update Closed Issues
 
 1. Look at closed issues without a milestone: <https://github.com/ezEngine/ezEngine/issues?q=is%3Aissue+is%3Aclosed+no%3Amilestone>
-1. Assign the 'Next Release' milestone to all the "good" issues, ie. the ones that were solved, not closed as no repo, not a bug, etc.
-1. Assign the 'Next Release - No Milestone' milestone to the ones that shouldn't be advertised.
+1. Assign the 'Next Release' milestone to all these issues.
 1. Do the same for the closed pull requests: <https://github.com/ezEngine/ezEngine/pulls?q=is%3Apr+is%3Aclosed+no%3Amilestone>
 
 ## Update the Version number
