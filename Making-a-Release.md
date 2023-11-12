@@ -83,4 +83,6 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 
 ## Let your friends know about it
 
-1. Twitter, etc
+1. Twitter
+1. Discord Show & Tell channel
+1. [GitHub Discussions](https://github.com/ezEngine/ezEngine/discussions/categories/show-and-tell)
