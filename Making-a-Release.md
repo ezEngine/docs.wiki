@@ -29,6 +29,11 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. Run the [Update Precompiled Tools Action](https://github.com/ezEngine/ezEngine/actions/workflows/update-precompiled-tools.yml)
 1. Update the submodule reference on the ezEngine 'dev' branch
 
+## Check the Release Template
+
+1. See this repository: <https://github.com/ezEngine/release-template>
+1. Check that its contents are still up to date. This affects the binary package generation (see below).
+
 ## Prepare the binary package
 
 1. Run the [Build Release Package Action](https://github.com/ezEngine/ezEngine/actions/workflows/build-release-package.yml)
