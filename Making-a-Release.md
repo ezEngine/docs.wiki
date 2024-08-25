@@ -44,14 +44,6 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. Now all asset caches and shader caches should be up to date
 1. (7) zip it again
 
-## Merge to the Release branch
-
-1. Create a PR to 'release'
-    * name = 'Release YY.M'
-    * milestone = 'Next Release'
-    * label = release
-1. merge, DON'T squash
-
 ## Prepare the Release Notes
 
 1. Look at the [previous milestone](https://github.com/ezEngine/ezEngine/releases) for inspiration.
@@ -63,6 +55,14 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. Rename the 'Next Release' milestone to 'Release YY.M'
 1. 'Close' the milestone
 1. Add a new milestone named 'Next Release'
+
+## Merge to the Release branch
+
+1. Create a PR to 'release'
+    * name = 'Release YY.M'
+    * milestone = 'Next Release'
+    * label = release
+1. merge, DON'T squash
 
 ## Draft a GitHub release
 
