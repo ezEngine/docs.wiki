@@ -42,7 +42,7 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
     1. Start and test Editor, Inspector, FileServe, etc
     1. If you find any issues, commit fixes and start over
 1. Now all asset caches and shader caches should be up to date
-1. (7) zip it again
+1. Zip it again with maximum compression.
 
 ## Prepare the Release Notes
 
