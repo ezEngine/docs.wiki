@@ -36,3 +36,25 @@ At runtime, the question is, whether one wants to work directly on a 1:1 represe
 
 Overall, I have the feeling that it might be easier to build a completely new render pipeline + UI in parallel and not touch the old one, until it is fully functional, and then switch over. That would allow us to try out some things first, before fully committing to it.
 This would probably also mean to reimplement all existing passes. While at it, we should review their properties. There are also weird passes like the EditorPickingPass, that has no input or outputs and therefore has no obvious point in time where it is executed or on what render targets it even operates.
+
+
+### Low Level Renderer
+An `ezRenderGraph` encapsulates a large sub-set of a rendered frame as a sub-graph. It can have inputs and outputs and will usually contain many `ezRenderPass` and `ezComputePass` instances. The inputs and outputs of the `ezRenderGraph` form another graph that forms the render dependencies of an entire frame.
+To not overcomplicate things, `ezRenderPass` and `ezComputePass` are executed in order of addition to the `ezRenderGraph`. Rebuilding the graph of passes is expensive in the `ezRenderGraph` so ideally this should not be done regularly but it should still be real-time compatible on smaller graphs. 
+
+We have to decide how to handle multiple `ezRenderGraph`s in a frame. We could work on each separately but the main benefit of the graph is to do optimal barriers / layout changes so on the boundary of the graphs we need to stich some stuff together. This could be automated by a higher level graph or we make sure that inputs / outputs of graphs need to define their target use and the user has to make sure to set it correctly when creating the graphs.
+
+
+### Render Pipeline
+Each render pipeline would create its own `ezRenderGraph`. E.g. the render graph for a shadow map will have the shadow map as output and the main view render graph will have the same shadow map as input.
+Each `ezRenderPipelinePass` in the pipeline will produce an array of `ezRenderPass` / `ezComputePass` instances.
+Currently, the render pipeline is only rebuilt if marked as dirty but it is unclear what changes would mark a pipeline as dirty. Assuming we go the route of creating a blackboard for the parameters of a pipeline, there are three scenarios:
+1. A simple parameter in a constant buffer is changed, eg. SSA strength. This just requires the SSAO pass to read ne new value 'somehow' and apply it to the constant buffer.
+2. The SSAO quality level is changed which requires the SSAO pass - and only the SSAO pass to re-create its render passes which requires a rebuilt of the render graph.
+3. The SSAO implementation is switched using a switch node. This requires rebuilding the high level render pipeline pass graph and then rebuilding out of the remaining nodes the render graph.
+
+<img width="1252" height="331" alt="RenderGraph" src="https://github.com/user-attachments/assets/8f9a5c03-36ff-40ce-a614-cedc52267db3" />
+
+There are multiple open issues:
+1. How do we differentiate between the three cases if we make a change to a parameter? I guess we can differentiate a full rebuilt of the pipeline by looking at just changes to switch nodes if we decide that's the only way to change the flow in the graph. For the later two cases it's a bit more difficult but we could just allow a node to call a function on the graph to inform it that it has made a change that requires re-evaluating its passes?
+2. How do we pass values from the backboard into a pass? Right now we match the nodes by name and pass in the values via key-value mappings on the reflected values but if we want to pull instead of push the value we need to somehow wire up the blackboard parameter with the reflection. This could be done by exposing reflected properties besides the nodes in the editor node graph but that could lead to a lot of exposed input pins of a lot of parameters are exposed.
