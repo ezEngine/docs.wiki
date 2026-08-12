@@ -1,5 +1,3 @@
-# Release Test Checklist
-
 What to run before publishing a release package. Everything here is done on a normal PC with the *downloaded package* - the point is to test what a user actually gets.
 
 ## 1. Get the package
