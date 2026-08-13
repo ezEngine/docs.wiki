@@ -16,15 +16,21 @@ Utilities\Scripts\ReleaseTest\Run-ReleaseTests.ps1 `
 
 Takes roughly 15-30 minutes. Exit code is the number of failed checks, and `Summary.md` in the output folder lists every check.
 
-Useful switches:
+Each switch below *adds* that group to the run. Give none of them and everything runs, without
+exception (including the slow remote-project checkout and standalone samples). Give any of them
+and only the given groups run.
 
 | Switch | Effect |
 |---|---|
-| `-Only Tools,Samples` | run a subset (`Tools`, `Samples`, `CppProjects`, `Mcp`) |
-| `-IncludeRemote` | also download, transform and run Bistro / Monster Attack / Store (slow, several GB) |
-| `-AllScenes` | run every scene of every project, not just the main scene |
-| `-Renderer DX11` | only one renderer instead of DX11 and Vulkan |
-| `-SkipExport` | skip the project export and the run of the exported project |
+| `-Tools` | the Tools group |
+| `-Cpp` | the CppProjects group |
+| `-Mcp` | the Mcp group |
+| `-EditorSamplesLocal` | local sample projects' main scene, through `ezPlayer` |
+| `-EditorSamplesRemote` | download, transform and run Bistro / Monster Attack / Store (slow, several GB) |
+| `-EditorSamplesAllScenes` | modifier: run every scene instead of just the main scene, for whichever of `-EditorSamplesLocal` / `-EditorSamplesRemote` is also given; enables neither by itself |
+| `-StandaloneSamples` | the standalone sample executables (`TextureSample`, `ShaderExplorer`, ...) |
+| `-Renderer DX11` | only one renderer instead of DX11 and Vulkan (`DX11`, `Vulkan`, or `All`) |
+| `-SkipExport` | skip the project export and the run of the exported project, within CppProjects |
 | `-BinDir <path>` | test a build workspace instead of a package |
 
 What the groups cover:
