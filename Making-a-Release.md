@@ -17,16 +17,16 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. Open 'version.txt' in the repo root and update it with the upcoming release version.
 1. Commit these changes to 'dev'.
 
+## Update the precompiled tools:
+
+1. Run the [Update Precompiled Tools Action](https://github.com/ezEngine/ezEngine/actions/workflows/update-precompiled-tools.yml)
+1. Update the submodule reference on the ezEngine 'dev' branch
+
 ## Update the API docs
 
 1. `PROJECT_NUMBER` is automatically patched by the docs pipeline.
 1. Run the [Update API Docs Action](https://github.com/ezEngine/ezEngine/actions/workflows/update-api-docs.yml)
 1. Have a look at <https://github.com/ezEngine/api-docs>. If necessary rebase and force push to remove old commits to reduce the repository size.
-
-## Update the precompiled tools:
-
-1. Run the [Update Precompiled Tools Action](https://github.com/ezEngine/ezEngine/actions/workflows/update-precompiled-tools.yml)
-1. Update the submodule reference on the ezEngine 'dev' branch
 
 ## Check the Release Template
 
@@ -42,6 +42,11 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. Now all asset caches and shader caches should be up to date
 1. Zip it again with maximum compression.
 
+## Make a Release branch
+
+1. Make a branch off 'dev': 'releases/release-YY-M'
+1. Consider making an '-rc1' branch first (see GitHub release)
+
 ## Prepare the Release Notes
 
 1. Look at the [previous milestone](https://github.com/ezEngine/ezEngine/releases) for inspiration.
@@ -54,12 +59,11 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. 'Close' the milestone
 1. Add a new milestone named 'Next Release'
 
-## Make a Release branch
-
-1. Make a branch off 'dev': 'releases/release-YY-M'
-1. Push & add follow up commits, if anything changes
-
 ## Draft a GitHub release
+
+**Make an RC1 release first, later the main release!**
+
+Make the releases off of the release branches and use the proper tags.
 
 1. Go to <https://github.com/ezEngine/ezEngine/releases>
 1. Look at previous release for inspiration
