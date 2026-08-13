@@ -14,8 +14,7 @@ Utilities\Scripts\ReleaseTest\Run-ReleaseTests.ps1 `
   -OutputDir "D:\ez-test\results-X.Y.Z"
 ```
 
-Takes roughly 15-30 minutes (the C++ builds dominate). Exit code is the number of failed checks, and
-`Summary.md` in the output folder lists every check with its log and screenshot.
+Takes roughly 15-30 minutes. Exit code is the number of failed checks, and `Summary.md` in the output folder lists every check.
 
 Useful switches:
 
