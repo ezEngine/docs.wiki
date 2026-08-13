@@ -54,13 +54,10 @@ Describes how to make a GitHub release with pre-compiled binaries of ezEngine.
 1. 'Close' the milestone
 1. Add a new milestone named 'Next Release'
 
-## Merge to the Release branch
+## Make a Release branch
 
-1. Create a PR to 'release'
-    * name = 'Release YY.M'
-    * milestone = 'Next Release'
-    * label = release
-1. merge, DON'T squash
+1. Make a branch off 'dev': 'releases/release-YY-M'
+1. Push & add follow up commits, if anything changes
 
 ## Draft a GitHub release
 
