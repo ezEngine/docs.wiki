@@ -84,4 +84,4 @@ Make the releases off of the release branches and use the proper tags.
 
 1. Twitter
 1. Discord Show & Tell channel
-1. [GitHub Discussions](https://github.com/ezEngine/ezEngine/discussions/categories/show-and-tell)
+1. [GitHub Discussions - Announcements](https://github.com/ezEngine/ezEngine/discussions/categories/announcements)
