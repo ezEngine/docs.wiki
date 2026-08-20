@@ -82,6 +82,6 @@ Make the releases off of the release branches and use the proper tags.
 
 ## Let your friends know about it
 
-1. Twitter
+1. [Twitter](https://x.com/ezEngineProject) and [Bluesky](https://bsky.app/profile/ezengine.bsky.social)
 1. Discord Show & Tell channel
 1. [GitHub Discussions - Announcements](https://github.com/ezEngine/ezEngine/discussions/categories/announcements)
